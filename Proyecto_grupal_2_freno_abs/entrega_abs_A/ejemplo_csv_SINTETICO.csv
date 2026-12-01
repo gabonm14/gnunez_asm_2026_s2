@@ -1,0 +1,9 @@
+t_s,tipo,modo,estado,pulsos,rpm,omega_rad_s,ref_rad_s,error_rad_s,servo_deg,servo_us,motor_pwm,u_norm,evento
+0.000,evento,b,ABRIENDO,0,nan,nan,nan,nan,180,2300,0,0,INICIO
+1.000,evento,b,ACELERANDO,0,nan,nan,nan,nan,180,2300,255,0,MOTOR_ON
+9.000,muestra,b,ACELERANDO,18,300.000,31.41593,nan,nan,180,2300,255,0,
+9.000,evento,b,FRENANDO,0,nan,nan,31.41593,0,180,2300,0,0,MOTOR_OFF
+9.001,evento,b,FRENANDO,0,nan,nan,31.41593,0,150,2033,0,0.6,APLICACION_FRENO
+9.100,muestra,b,FRENANDO,17,283.333,29.67060,30.63053,-0.95993,150,2033,0,0.6,
+9.200,muestra,b,FRENANDO,16,266.667,27.92527,29.84513,-1.91986,150,2033,0,0.6,
+9.300,evento,b,FRENANDO,0,nan,nan,29.84513,-1.91986,180,2300,0,0,FIN
