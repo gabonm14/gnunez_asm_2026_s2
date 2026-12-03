@@ -1,0 +1,4 @@
+Pruebas host C++17 con mocks: PASS
+Calibracion requerida y limites invalidos; r durante apertura y tras 20 s; b con demora; m sin freno; f; x; bloqueo PID sin ganancias; signo del control, saturacion y antiwindup.
+CSV sintetico: 14 columnas consistentes.
+No se compilo para ESP32 ni se ejecuto MATLAB ni hardware.
