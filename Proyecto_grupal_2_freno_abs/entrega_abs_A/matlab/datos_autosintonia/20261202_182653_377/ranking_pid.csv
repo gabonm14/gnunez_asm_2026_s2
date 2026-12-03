@@ -1,0 +1,10 @@
+Kp,Ki,Kd,PI_base,omega_inicial_rad_s,RMSE_rad_s,variacion_servo_deg_s,archivo
+0.3,0.06,0,1,29.6706,0.885400930543898,79.2,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_01\ensayo_p_20261202_182705_769.csv
+0.25,0.04,0.02,0,27.92527,0.950845322201251,75.6,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_06\ensayo_p_20261202_182948_086.csv
+0.35,0.08,0.02,0,31.41593,1.23240541247148,183.1,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_09\ensayo_p_20261202_183109_145.csv
+0.35,0.08,0,0,31.41593,1.32713930158367,85.8,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_05\ensayo_p_20261202_182920_358.csv
+0.35,0.04,0.02,0,29.6706,1.34191978147876,110.9,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_07\ensayo_p_20261202_183014_539.csv
+0.35,0.04,0,0,29.6706,1.72950804883701,50.2,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_03\ensayo_p_20261202_182802_022.csv
+0.25,0.04,0,0,29.6706,1.74912202784054,21,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_02\ensayo_p_20261202_182734_284.csv
+0.25,0.08,0.02,0,31.41593,2.15023005347939,42.9,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_08\ensayo_p_20261202_183042_438.csv
+0.25,0.08,0,0,27.92527,2.4759076683364,4.7,C:\Users\gabon\Downloads\ABS_subgrupo_A_inicio\entrega_abs_A\matlab\datos_autosintonia\20261202_182653_377\candidato_04\ensayo_p_20261202_182827_927.csv
